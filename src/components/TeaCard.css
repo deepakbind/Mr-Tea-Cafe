@@ -1,0 +1,52 @@
+/* IMAGE BOX */
+.image-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+/* IMAGE */
+.card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+/* DARK OVERLAY */
+.image-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0);   /* default transparent */
+  transition: 0.3s ease;
+  z-index: 1;
+}
+
+/* VIEW BUTTON (CENTER) */
+.view-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);  /* hidden */
+  opacity: 0;
+  padding: 10px 20px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+  z-index: 2;
+}
+
+/* 🔥 HOVER EFFECT */
+.image-box:hover::after {
+  background: rgba(0,0,0,0.6);   /* dark overlay */
+}
+
+.image-box:hover .view-btn {
+  transform: translate(-50%, -50%) scale(1);  /* show */
+  opacity: 1;
+}

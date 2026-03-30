@@ -1,0 +1,210 @@
+.menu-page {
+  background: #f5f5f5;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.menu-card {
+  background: #1e1e1e;
+  color: white;
+  padding: 40px;
+  width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.menu-title {
+  text-align: center;
+  color: orange;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.menu-heading {
+  background: orange;
+  color: rgb(202, 38, 38);
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px dotted #555;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.menu-item:hover {
+  color: orange;
+}
+
+.menu-page {
+  margin-top: 40px;
+  margin-bottom: 60px;
+}
+
+/* menu card */
+.menu-heading-section {
+  text-align: center;
+  padding: 60px 20px 20px;
+  background: #f5f5f5;
+}
+
+.menu-heading-section h2 {
+  font-size: 36px;
+  color: #2c2c2c;
+  margin-bottom: 10px;
+}
+
+.menu-heading-section p {
+  color: #666;
+  font-size: 16px;
+}
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px dashed #444;
+  color: #fff; /* 👈 text white */
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+/* hover effect */
+.menu-item:hover {
+  transform: translateX(5px);
+  color: orange;
+}
+
+/* price styling */
+.menu-item span {
+  color: orange;
+  font-weight: 500;
+}
+
+/* view function */
+/* MODAL */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: orange;
+  font-size: 22px;
+}
+
+/* CLOSE */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* navbar fix issue solve */
+.scroll-fix {
+  scroll-margin-top: 100px;
+}
+
+/* Searching pannel */
+.search-section {
+  padding: 20px 0;
+  background: #f8f8f8;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  display: block;
+  padding: 12px 20px;
+  border-radius: 30px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #8b5e3c;
+}
+.search-box {
+  position: relative;
+  max-width: 400px;
+  margin: auto;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 15px 10px 40px; /* left space for icon */
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+/* 🔍 ICON STYLE */
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #888;
+}
